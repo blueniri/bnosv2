@@ -1,0 +1,30 @@
+modules:
+
+  - type: dnf
+    repos:
+      files:
+        - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+    install:
+      packages:
+        - niri
+        - noctalia
+        - sddm
+
+        # Supporting
+        - fuse-overlayfs
+        - gnome-keyring
+        - nautilus
+        - polkit
+        - lxqt-policykit
+        - qt6ct
+        - qt6-qtwayland
+        - xdg-desktop-portal-gtk
+        - xdg-desktop-portal-gnome
+        - xdg-user-dirs
+        - xdg-utils
+        - xwayland-satellite
+
+      exclude:
+        - alacritty
+        - waybar
+        - fuzzel
