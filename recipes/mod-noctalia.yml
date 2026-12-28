@@ -1,7 +1,8 @@
 modules:
   - type: dnf
     repos:
-      - terra.repo # Copies in .repo file from files/rpm-ostree/. to /etc/yum.repos.d/.
+      files:
+        - terra.repo # Copies in .repo file from files/rpm-ostree/. to /etc/yum.repos.d/.
     install:
       packages:
         - repo: terra
