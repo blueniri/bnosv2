@@ -5,9 +5,7 @@ modules:
         - terra.repo # Copies in .repo file from files/rpm-ostree/. to /etc/yum.repos.d/.
     install:
       packages:
-        - repo: terra
-          packages:
-            - umbriel
-            - noctalia
-            - noctalia-greeter
+        - umbriel
+        - noctalia
+        - noctalia-greeter
   - type: signing
