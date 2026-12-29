@@ -8,6 +8,7 @@ modules:
         - umbriel
         - noctalia
         - noctalia-greeter
+        - luciole
         
         # Supporting; needs review/pruning
         - fuse-overlayfs
