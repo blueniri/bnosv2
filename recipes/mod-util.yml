@@ -10,3 +10,7 @@ modules:
       - fontconfig           # Font management
       - mediawriter          # Fedora Media Writer
       
+  - type: dnf
+    install:
+      packages:
+        - fastfetch
