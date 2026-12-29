@@ -23,7 +23,6 @@ modules:
 #------------------------------------------------------------------------------
 # Main
 #------------------------------------------------------------------------------
-  - from-file: mod-niri.yml       # Niri and dependencies
   - from-file: mod-noctalia.yml   # Compositor/Desktop Shell
   - from-file: mod-util.yml       # Utilities
   - from-file: mod-pass.yml       # Password Management
