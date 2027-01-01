@@ -10,6 +10,16 @@ modules:
         - emacs
         - fontconfig           # Font management
         - mediawriter          # Fedora Media Writer
+
+  - type: dnf
+    install:
+      packages:
+        - syncthing
+
+  - type: systemd
+    user:
+      enabled:
+        - syncthing.service
   
   - type: systemd
     user:
